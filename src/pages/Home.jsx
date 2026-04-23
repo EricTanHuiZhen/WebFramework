@@ -1,5 +1,6 @@
-import Header from "../components/header";
-import Footer from "../components/footer";
+import { Link } from "react-router-dom";
+import Header from "../components/Header";
+import Footer from "../components/Footer";
 import "../styles/Home.css";
 
 function Home() {
@@ -9,9 +10,9 @@ function Home() {
       <main className="home-main">
         <h2 className="home-title">Bem-vindo ao <span>BlackBuster</span></h2>
         <p className="home-subtitle">Alugue os melhores filmes de onde você estiver. Simples, rápido e barato.</p>
-        <a href="/movies">
+        <Link to="/movies">
           <button className="home-button">Ver Filmes</button>
-        </a>
+        </Link>
       </main>
       <Footer />
     </div>
